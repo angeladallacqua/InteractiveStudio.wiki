@@ -7,3 +7,7 @@ This Flashlight Rave is a fun interaction for anyone who likes to see, play, and
 Click this Link to see how it works!
 
 [Flashlight Rave](https://youtu.be/JAJlFmSb0to)
+
+[Flashlight Rave Part 2](https://youtu.be/X2I3JS8pp6o)
+
+[Flashlight Rave Part 3](https://youtu.be/LDE1QZVz4Zc)
