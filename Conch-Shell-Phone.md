@@ -14,8 +14,6 @@ The Conch Shell Phone is an interactive piece where when you pick it up, you cou
 
 See how it works!
 
-[Conch Shell Phone](https://youtu.be/aY3wA2KUCGQ)
-
-[Conch Shell Phone says "Put Me Down"](https://youtu.be/FEzR-_9tslI)
+[Conch Shell Phone](https://youtu.be/OpcyEfg2aGo)
 
 [Conch Shell Blooper](https://youtu.be/Q_71ejku214)
